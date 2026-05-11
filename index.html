@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>South El Monte Retail | New Pad Development · Anchored by In-N-Out Burger</title>
+<meta name="description" content="±3.5-acre pad development anchored by In-N-Out Burger. Direct 60 Freeway exposure. Prime pads available for lease at Santa Anita Ave & Merced Ave, South El Monte, CA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0a0f1e;
+    --navy2: #0f172a;
+    --navy3: #1e293b;
+    --gold: #c9a84c;
+    --gold-light: #e4c978;
+    --white: #ffffff;
+    --muted: #94a3b8;
+    --green: #22c55e;
+    --amber: #f59e0b;
+    --blue: #3b82f6;
+    --red: #ef4444;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    line-height: 1.6;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 48px;
+    background: rgba(10,15,30,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .nav-brand {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.7); text-decoration: none;
+    font-size: 13px; font-weight: 500; letter-spacing: 0.05em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold); color: var(--navy);
+    padding: 10px 24px; border-radius: 4px;
+    font-size: 13px; font-weight: 700; text-decoration: none;
+    letter-spacing: 0.05em; transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative; height: 100vh; min-height: 700px;
+    display: flex; align-items: flex-end;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background-image: url('assets/aerial.jpg');
+    background-size: cover; background-position: center 30%;
+    transform: scale(1.05);
+    animation: slowZoom 20s ease-in-out infinite alternate;
+  }
+  @keyframes slowZoom { from { transform: scale(1.0); } to { transform: scale(1.08); } }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(10,15,30,0.2) 0%,
+      rgba(10,15,30,0.15) 40%,
+      rgba(10,15,30,0.85) 80%,
+      rgba(10,15,30,1) 100%
+    );
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    padding: 0 48px 64px;
+    max-width: 900px;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold); padding: 6px 16px; border-radius: 100px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; margin-bottom: 20px;
+  }
+  .hero-eyebrow::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--green); animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 78px);
+    line-height: 1.05; font-weight: 700;
+    margin-bottom: 20px;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero-sub {
+    font-size: clamp(16px, 2vw, 20px); color: rgba(255,255,255,0.75);
+    font-weight: 300; margin-bottom: 36px; max-width: 600px;
+  }
+  .hero-stats {
+    display: flex; gap: 40px; margin-bottom: 40px;
+  }
+  .hero-stat { border-left: 2px solid var(--gold); padding-left: 16px; }
+  .hero-stat-num { font-size: 28px; font-weight: 700; color: var(--white); }
+  .hero-stat-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+  .hero-actions { display: flex; gap: 16px; }
+  .btn-primary {
+    background: var(--gold); color: var(--navy);
+    padding: 14px 32px; border-radius: 4px;
+    font-size: 14px; font-weight: 700; text-decoration: none;
+    letter-spacing: 0.05em; transition: all 0.2s;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-outline {
+    border: 1px solid rgba(255,255,255,0.3); color: var(--white);
+    padding: 14px 32px; border-radius: 4px;
+    font-size: 14px; font-weight: 500; text-decoration: none;
+    transition: all 0.2s;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* ── STATUS TICKER ── */
+  .status-bar {
+    background: var(--navy2); border-top: 1px solid rgba(201,168,76,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    padding: 0 48px;
+    display: flex; align-items: stretch;
+    overflow-x: auto;
+  }
+  .status-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 18px 32px; flex-shrink: 0;
+    border-right: 1px solid rgba(255,255,255,0.06);
+  }
+  .status-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .dot-green { background: var(--green); }
+  .dot-amber { background: var(--amber); }
+  .dot-blue { background: var(--blue); }
+  .status-name { font-size: 13px; font-weight: 600; color: var(--white); }
+  .status-badge {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 3px 10px; border-radius: 100px;
+  }
+  .badge-green { background: rgba(34,197,94,0.15); color: var(--green); }
+  .badge-amber { background: rgba(245,158,11,0.15); color: var(--amber); }
+  .badge-blue { background: rgba(59,130,246,0.15); color: var(--blue); }
+
+  /* ── SECTIONS ── */
+  section { padding: 96px 48px; }
+  .section-label {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px); font-weight: 700;
+    line-height: 1.15; margin-bottom: 16px;
+  }
+  .section-sub { color: var(--muted); font-size: 16px; max-width: 560px; }
+  .divider { height: 1px; background: rgba(255,255,255,0.06); margin: 0 48px; }
+
+  /* ── HIGHLIGHTS ── */
+  #highlights { background: var(--navy2); }
+  .highlights-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 48px; margin-top: 56px; align-items: center;
+  }
+  .highlights-image {
+    border-radius: 8px; overflow: hidden;
+    aspect-ratio: 4/3; position: relative;
+  }
+  .highlights-image img { width: 100%; height: 100%; object-fit: cover; }
+  .highlights-image-badge {
+    position: absolute; bottom: 16px; left: 16px;
+    background: rgba(10,15,30,0.9); border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold); padding: 8px 16px; border-radius: 4px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
+  }
+  .feature-list { display: flex; flex-direction: column; gap: 0; }
+  .feature-item {
+    display: flex; align-items: flex-start; gap: 16px;
+    padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .feature-item:first-child { padding-top: 0; }
+  .feature-icon {
+    width: 40px; height: 40px; border-radius: 8px;
+    background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.2);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; font-size: 18px;
+  }
+  .feature-text h3 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  .feature-text p { font-size: 13px; color: var(--muted); }
+
+  /* ── TENANT MIX ── */
+  #tenants { background: var(--navy); }
+  .tenants-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px; flex-wrap: wrap; gap: 16px; }
+  .anchor-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(34,197,94,0.1); border: 1px solid rgba(34,197,94,0.3);
+    padding: 6px 16px; border-radius: 4px;
+    font-size: 12px; font-weight: 600; color: var(--green);
+  }
+  .pad-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .pad-card {
+    background: var(--navy2); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px; padding: 28px; position: relative; overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .pad-card:hover { border-color: rgba(201,168,76,0.3); transform: translateY(-2px); }
+  .pad-card.available { border-color: rgba(59,130,246,0.3); }
+  .pad-card-status {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 4px 12px; border-radius: 100px;
+    display: inline-block; margin-bottom: 20px;
+  }
+  .pad-number { font-size: 11px; color: var(--muted); font-weight: 600; letter-spacing: 0.1em; margin-bottom: 8px; }
+  .pad-name { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+  .pad-size { font-size: 13px; color: var(--gold); font-weight: 600; margin-bottom: 12px; }
+  .pad-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .pad-card-accent {
+    position: absolute; top: 0; right: 0;
+    width: 60px; height: 60px;
+    background: linear-gradient(135deg, transparent 50%, rgba(201,168,76,0.08) 50%);
+  }
+
+  /* ── SITE PLAN ── */
+  #siteplan { background: var(--navy2); }
+  .siteplan-img {
+    margin-top: 48px; border-radius: 8px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .siteplan-img img { width: 100%; display: block; }
+
+  /* ── DEMOGRAPHICS ── */
+  #demographics { background: var(--navy); }
+  .demo-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 56px; align-items: start; }
+  .demo-table-wrap { overflow-x: auto; }
+  .demo-table { width: 100%; border-collapse: collapse; }
+  .demo-table th {
+    text-align: right; font-size: 11px; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--gold); padding: 12px 16px;
+    border-bottom: 1px solid rgba(201,168,76,0.3);
+  }
+  .demo-table th:first-child { text-align: left; }
+  .demo-table td {
+    padding: 14px 16px; font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    text-align: right;
+  }
+  .demo-table td:first-child { text-align: left; color: var(--muted); font-size: 13px; }
+  .demo-table tr:hover td { background: rgba(255,255,255,0.02); }
+  .traffic-cards { display: flex; flex-direction: column; gap: 16px; }
+  .traffic-card {
+    background: var(--navy2); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px; padding: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .traffic-road { font-size: 14px; font-weight: 600; }
+  .traffic-road-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .traffic-adt { font-size: 28px; font-weight: 700; color: var(--gold); }
+  .traffic-adt-label { font-size: 10px; color: var(--muted); text-align: right; font-weight: 600; letter-spacing: 0.08em; }
+
+  /* ── LOCATION ── */
+  #location { background: var(--navy2); }
+  .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 56px; align-items: start; }
+  .map-wrap { border-radius: 8px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); }
+  .map-wrap img { width: 100%; display: block; }
+  .location-details { display: flex; flex-direction: column; gap: 24px; }
+  .location-detail-item { padding: 20px; background: var(--navy3); border-radius: 8px; }
+  .location-detail-label { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .location-detail-value { font-size: 15px; font-weight: 600; }
+  .location-detail-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--navy); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 56px; }
+  .broker-card {
+    background: var(--navy2); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px; padding: 36px;
+    transition: border-color 0.2s;
+  }
+  .broker-card:hover { border-color: rgba(201,168,76,0.3); }
+  .broker-firm { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+  .broker-name { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+  .broker-dre { font-size: 12px; color: var(--muted); margin-bottom: 24px; }
+  .broker-contacts { display: flex; flex-direction: column; gap: 10px; }
+  .broker-contact { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+  .broker-contact a { color: var(--white); text-decoration: none; transition: color 0.2s; }
+  .broker-contact a:hover { color: var(--gold); }
+  .contact-icon { font-size: 16px; width: 20px; text-align: center; }
+  .broker-logo { margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); }
+  .broker-logo img { height: 32px; opacity: 0.85; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy2); border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 32px 48px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .footer-logos { display: flex; align-items: center; gap: 24px; }
+  .footer-logos img { height: 24px; opacity: 0.6; }
+  .footer-disclaimer { font-size: 11px; color: rgba(255,255,255,0.3); max-width: 600px; line-height: 1.5; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 14px 24px; }
+    .nav-links { display: none; }
+    section { padding: 64px 24px; }
+    .divider { margin: 0 24px; }
+    .hero-content { padding: 0 24px 48px; }
+    .hero-stats { gap: 24px; flex-wrap: wrap; }
+    .highlights-grid,
+    .demo-layout,
+    .location-grid,
+    .contact-grid { grid-template-columns: 1fr; }
+    .status-bar { padding: 0 16px; }
+    footer { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">South El Monte Retail</div>
+  <ul class="nav-links">
+    <li><a href="#highlights">Highlights</a></li>
+    <li><a href="#tenants">Available Pads</a></li>
+    <li><a href="#demographics">Demographics</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Leasing Inquiries</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Now Leasing · May 2026</div>
+    <h1>South El Monte<br><span>Retail</span></h1>
+    <p class="hero-sub">±3.5-Acre Pad Development · Anchored by In-N-Out Burger · Direct 60 Freeway Exposure</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">±220K</div>
+        <div class="hero-stat-label">60 Fwy ADT</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">853K</div>
+        <div class="hero-stat-label">5-Mile Population</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">3.5 AC</div>
+        <div class="hero-stat-label">Pad Development</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">Q4 '26</div>
+        <div class="hero-stat-label">In-N-Out Opening</div>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Contact Leasing Team</a>
+      <a href="#tenants" class="btn-outline">View Available Pads</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATUS BAR -->
+<div class="status-bar">
+  <div class="status-item">
+    <div class="status-dot dot-green"></div>
+    <div class="status-name">In-N-Out Burger</div>
+    <span class="status-badge badge-green">Under Construction</span>
+  </div>
+  <div class="status-item">
+    <div class="status-dot dot-amber"></div>
+    <div class="status-name">Coffee Drive-Thru</div>
+    <span class="status-badge badge-amber">In Lease Negotiation</span>
+  </div>
+  <div class="status-item">
+    <div class="status-dot dot-amber"></div>
+    <div class="status-name">EV Charging</div>
+    <span class="status-badge badge-amber">In Lease Negotiation</span>
+  </div>
+  <div class="status-item">
+    <div class="status-dot dot-blue"></div>
+    <div class="status-name">Pad 1 · Drive-Thru CUP Approved</div>
+    <span class="status-badge badge-blue">Available</span>
+  </div>
+  <div class="status-item">
+    <div class="status-dot dot-blue"></div>
+    <div class="status-name">Pad 2</div>
+    <span class="status-badge badge-blue">Available</span>
+  </div>
+</div>
+
+<!-- HIGHLIGHTS -->
+<section id="highlights">
+  <div class="section-label">Property Overview</div>
+  <div class="highlights-grid">
+    <div>
+      <h2 class="section-title">A Premier Retail<br>Destination in Motion</h2>
+      <p class="section-sub">1105 Santa Anita Ave, South El Monte, CA 91733 · NWC Santa Anita Ave & Merced Ave</p>
+      <div class="feature-list" style="margin-top:40px;">
+        <div class="feature-item">
+          <div class="feature-icon">🛣️</div>
+          <div class="feature-text">
+            <h3>Direct 60 Freeway Exposure</h3>
+            <p>On/off ramp access at Santa Anita. Minutes to the 605 Freeway.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📡</div>
+          <div class="feature-text">
+            <h3>97-Ft Approved Multi-Tenant Pylon</h3>
+            <p>City-approved freeway pylon with 4 tenant panels and Halo LED lighting.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🏘️</div>
+          <div class="feature-text">
+            <h3>Surging Rooftop Growth</h3>
+            <p>88 apartments + townhomes adjacent. 35 new single-family homes immediately north.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🚦</div>
+          <div class="feature-text">
+            <h3>Signalized Hard Corner</h3>
+            <p>Full traffic signal at Santa Anita Ave & Fawcett. High-visibility intersection.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">👥</div>
+          <div class="feature-text">
+            <h3>Dense Urban Infill</h3>
+            <p>853,000 people within a 5-mile drive. $98,700 average household income.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="highlights-image">
+        <img src="assets/aerial-overlay.jpg" alt="South El Monte Retail Development Aerial with Site Plan" loading="lazy">
+        <div class="highlights-image-badge">Aerial · Site Plan Overlay · May 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TENANT MIX -->
+<section id="tenants">
+  <div class="tenants-header">
+    <div>
+      <div class="section-label">Tenant Mix</div>
+      <h2 class="section-title">Available Pads</h2>
+      <p class="section-sub">1 anchor delivered · 2 pads in lease negotiation · 2 pads remaining</p>
+    </div>
+    <div class="anchor-badge">
+      ✅ &nbsp;Anchored by In-N-Out Burger · Q4 2026
+    </div>
+  </div>
+
+  <div class="pad-grid">
+
+    <!-- In-N-Out -->
+    <div class="pad-card" style="border-color:rgba(34,197,94,0.3);">
+      <div class="pad-card-accent"></div>
+      <span class="pad-card-status badge-green">Under Construction</span>
+      <div class="pad-number">ANCHOR</div>
+      <div class="pad-name">In-N-Out Burger</div>
+      <div class="pad-size">Freestanding · Drive-Thru</div>
+      <div class="pad-desc">Projected opening Q4 2026. Construction actively in progress. Anchor draw for the entire pad development.</div>
+    </div>
+
+    <!-- Coffee -->
+    <div class="pad-card" style="border-color:rgba(245,158,11,0.3);">
+      <div class="pad-card-accent"></div>
+      <span class="pad-card-status badge-amber">In Lease Negotiation</span>
+      <div class="pad-number">PAD · DRIVE-THRU</div>
+      <div class="pad-name">National Coffee</div>
+      <div class="pad-size">±986 SF · Freestanding Drive-Thru</div>
+      <div class="pad-desc">Freestanding pad with dedicated stacking lane positioned mid-center of the development.</div>
+    </div>
+
+    <!-- EV -->
+    <div class="pad-card" style="border-color:rgba(245,158,11,0.3);">
+      <div class="pad-card-accent"></div>
+      <span class="pad-card-status badge-amber">In Lease Negotiation</span>
+      <div class="pad-number">PAD · EV CHARGING</div>
+      <div class="pad-name">National EV Charging</div>
+      <div class="pad-size">Multi-Bay EV Charging</div>
+      <div class="pad-desc">Major national operator targeting a completed pad on a long-term lease.</div>
+    </div>
+
+    <!-- Pad 1 -->
+    <div class="pad-card available">
+      <div class="pad-card-accent"></div>
+      <span class="pad-card-status badge-blue">Available</span>
+      <div class="pad-number">PAD 1</div>
+      <div class="pad-name">Drive-Thru End-Cap</div>
+      <div class="pad-size">±3,750 SF · Drive-Thru CUP Approved</div>
+      <div class="pad-desc">Flexible drive-thru-ready pad beside In-N-Out. Options: drive-thru end cap, entire pad, ground lease, BTS, or RBTS. Drive-thru CUP approved.</div>
+    </div>
+
+    <!-- Pad 2 -->
+    <div class="pad-card available">
+      <div class="pad-card-accent"></div>
+      <span class="pad-card-status badge-blue">Available</span>
+      <div class="pad-number">PAD 2</div>
+      <div class="pad-name">Corner Shops</div>
+      <div class="pad-size">±5,000 SF · Demisable from ±1,000 SF</div>
+      <div class="pad-desc">Prime corner shops at Santa Anita Ave. Divisible from ±1,000 SF with patio. Ideal for single tenant or multi-tenant configuration.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SITE PLAN -->
+<section id="siteplan" style="padding-top:48px; padding-bottom:96px;">
+  <div class="section-label">Development Layout</div>
+  <h2 class="section-title">Concept Site Plan</h2>
+  <div class="siteplan-img">
+    <img src="assets/aerial-overlay.jpg" alt="South El Monte Retail Site Plan" loading="lazy">
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- DEMOGRAPHICS -->
+<section id="demographics">
+  <div class="section-label">Market Data</div>
+  <div class="demo-layout">
+    <div>
+      <h2 class="section-title">Demographics &<br>Traffic Counts</h2>
+      <p class="section-sub" style="margin-bottom:40px;">Dense, high-income urban market with exceptional freeway visibility and access.</p>
+      <div class="demo-table-wrap">
+        <table class="demo-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>1 Mile</th>
+              <th>3 Miles</th>
+              <th>5 Miles</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Population</td>
+              <td>37,500</td>
+              <td>316,000</td>
+              <td>853,000</td>
+            </tr>
+            <tr>
+              <td>Households</td>
+              <td>10,200</td>
+              <td>85,300</td>
+              <td>232,400</td>
+            </tr>
+            <tr>
+              <td>Avg HH Income</td>
+              <td>$84,500</td>
+              <td>$92,100</td>
+              <td>$98,700</td>
+            </tr>
+            <tr>
+              <td>Daytime Pop.</td>
+              <td>29,400</td>
+              <td>260,000</td>
+              <td>705,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <p class="section-sub" style="margin-bottom:32px;">Average Daily Traffic</p>
+      <div class="traffic-cards">
+        <div class="traffic-card">
+          <div>
+            <div class="traffic-road">60 Freeway</div>
+            <div class="traffic-road-sub">Direct east + west access at Santa Anita</div>
+          </div>
+          <div>
+            <div class="traffic-adt">220K</div>
+            <div class="traffic-adt-label">ADT</div>
+          </div>
+        </div>
+        <div class="traffic-card">
+          <div>
+            <div class="traffic-road">Santa Anita Ave</div>
+            <div class="traffic-road-sub">Primary street frontage</div>
+          </div>
+          <div>
+            <div class="traffic-adt">24K</div>
+            <div class="traffic-adt-label">ADT</div>
+          </div>
+        </div>
+        <div class="traffic-card">
+          <div>
+            <div class="traffic-road">Merced Ave</div>
+            <div class="traffic-road-sub">Signalized hard corner</div>
+          </div>
+          <div>
+            <div class="traffic-adt">11.5K</div>
+            <div class="traffic-adt-label">ADT</div>
+          </div>
+        </div>
+        <div class="traffic-card">
+          <div>
+            <div class="traffic-road">605 Freeway</div>
+            <div class="traffic-road-sub">1.2 mi east · I-10, I-105 connection</div>
+          </div>
+          <div>
+            <div class="traffic-adt">1.2 mi</div>
+            <div class="traffic-adt-label">EAST</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="section-label">Location</div>
+  <div class="location-grid">
+    <div>
+      <h2 class="section-title">Prime Freeway<br>Corridor Location</h2>
+      <div class="location-details" style="margin-top:36px;">
+        <div class="location-detail-item">
+          <div class="location-detail-label">Address</div>
+          <div class="location-detail-value">1105 Santa Anita Ave</div>
+          <div class="location-detail-sub">South El Monte, CA 91733</div>
+        </div>
+        <div class="location-detail-item">
+          <div class="location-detail-label">Intersection</div>
+          <div class="location-detail-value">NWC Santa Anita Ave & Merced Ave</div>
+          <div class="location-detail-sub">Signalized full-access intersection</div>
+        </div>
+        <div class="location-detail-item">
+          <div class="location-detail-label">Freeway Access</div>
+          <div class="location-detail-value">CA 60 · On/Off at Santa Anita</div>
+          <div class="location-detail-sub">605 Freeway 1.2 miles east</div>
+        </div>
+        <div class="location-detail-item">
+          <div class="location-detail-label">Pylon Signage</div>
+          <div class="location-detail-value">97-Ft Multi-Tenant Pylon</div>
+          <div class="location-detail-sub">City-approved · Direct visibility to 60 + 605 Fwys · Halo LED</div>
+        </div>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <img src="assets/location-map.jpg" alt="South El Monte Location Map" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Leasing Information</div>
+  <h2 class="section-title">Contact the Leasing Team</h2>
+  <p class="section-sub">For availability, terms, and site tours — reach out directly to either broker.</p>
+  <div class="contact-grid">
+
+    <div class="broker-card">
+      <div class="broker-firm">Gentz Commercial</div>
+      <div class="broker-name">Chris Gentzkow</div>
+      <div class="broker-dre">CA DRE 01255097</div>
+      <div class="broker-contacts">
+        <div class="broker-contact">
+          <span class="contact-icon">📞</span>
+          <a href="tel:5624726936">(562) 472-6936</a>
+        </div>
+        <div class="broker-contact">
+          <span class="contact-icon">✉️</span>
+          <a href="mailto:chris@gentz.co">chris@gentz.co</a>
+        </div>
+      </div>
+      <div class="broker-logo">
+        <img src="assets/logo-gentz.png" alt="Gentz Commercial">
+      </div>
+    </div>
+
+    <div class="broker-card">
+      <div class="broker-firm">KTK Development Partners</div>
+      <div class="broker-name">Kurt Kurtti</div>
+      <div class="broker-dre">CA DRE 02002122</div>
+      <div class="broker-contacts">
+        <div class="broker-contact">
+          <span class="contact-icon">📞</span>
+          <a href="tel:9496334828">(949) 633-4828</a>
+        </div>
+        <div class="broker-contact">
+          <span class="contact-icon">✉️</span>
+          <a href="mailto:kurt@ktkpartners.com">kurt@ktkpartners.com</a>
+        </div>
+      </div>
+      <div class="broker-logo">
+        <img src="assets/logo-ktk.png" alt="KTK Development Partners">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logos">
+    <img src="assets/logo-gentz.png" alt="Gentz Commercial">
+    <img src="assets/logo-ktk.png" alt="KTK Development Partners">
+  </div>
+  <div class="footer-disclaimer">
+    Information deemed reliable but not guaranteed; verify independently. Square footages, dimensions, and tenant status subject to change. © 2026 Gentz Commercial · All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
