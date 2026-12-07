@@ -120,7 +120,7 @@
   .hero-stat { border-left: 2px solid var(--gold); padding-left: 16px; }
   .hero-stat-num { font-size: 28px; font-weight: 700; color: var(--white); }
   .hero-stat-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
-  .hero-actions { display: flex; gap: 16px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 16px; }
   .btn-primary {
     background: var(--gold); color: var(--navy);
     padding: 14px 32px; border-radius: 4px;
@@ -381,6 +381,7 @@
     <div class="hero-actions">
       <a href="#contact" class="btn-primary">Contact Leasing Team</a>
       <a href="#tenants" class="btn-outline">View Available Pads</a>
+      <a href="https://drive.google.com/file/d/1lCYE7Q0YFrquYz40U-T0xuQ7YQNfjhO7/view" class="btn-outline" target="_blank" rel="noopener">Download Brochure</a>
     </div>
   </div>
 </section>
@@ -404,12 +405,17 @@
   </div>
   <div class="status-item">
     <div class="status-dot dot-blue"></div>
-    <div class="status-name">Pad 1 · Drive-Thru CUP Approved</div>
+    <div class="status-name">Pad 1 · Corner Shops</div>
     <span class="status-badge badge-blue">Available</span>
   </div>
   <div class="status-item">
     <div class="status-dot dot-blue"></div>
-    <div class="status-name">Pad 2</div>
+    <div class="status-name">Pad 2 · Drive-Thru CUP Approved</div>
+    <span class="status-badge badge-blue">Available</span>
+  </div>
+  <div class="status-item">
+    <div class="status-dot dot-blue"></div>
+    <div class="status-name">Pad 3 · Drive-Thru Ready</div>
     <span class="status-badge badge-blue">Available</span>
   </div>
 </div>
@@ -476,7 +482,7 @@
     <div>
       <div class="section-label">Tenant Mix</div>
       <h2 class="section-title">Available Pads</h2>
-      <p class="section-sub">1 anchor delivered · 2 pads in lease negotiation · 2 pads remaining</p>
+      <p class="section-sub">1 anchor under construction · 1 drive-thru in lease negotiation · 3 pads available</p>
     </div>
     <div class="anchor-badge">
       ✅ &nbsp;Anchored by In-N-Out Burger · Q4 2026
@@ -491,8 +497,8 @@
       <span class="pad-card-status badge-green">Under Construction</span>
       <div class="pad-number">ANCHOR</div>
       <div class="pad-name">In-N-Out Burger</div>
-      <div class="pad-size">Freestanding · Drive-Thru</div>
-      <div class="pad-desc">Projected opening Q4 2026. Construction actively in progress. Anchor draw for the entire pad development.</div>
+      <div class="pad-size">±3,750 SF · Freestanding Drive-Thru</div>
+      <div class="pad-desc">Under construction, opening Q4 2026. Anchor draw for the entire pad development.</div>
     </div>
 
     <!-- Coffee -->
@@ -505,24 +511,14 @@
       <div class="pad-desc">Freestanding pad with dedicated stacking lane positioned mid-center of the development.</div>
     </div>
 
-    <!-- EV -->
-    <div class="pad-card" style="border-color:rgba(245,158,11,0.3);">
-      <div class="pad-card-accent"></div>
-      <span class="pad-card-status badge-amber">In Lease Negotiation</span>
-      <div class="pad-number">PAD · EV CHARGING</div>
-      <div class="pad-name">National EV Charging</div>
-      <div class="pad-size">Multi-Bay EV Charging</div>
-      <div class="pad-desc">Major national operator targeting a completed pad on a long-term lease.</div>
-    </div>
-
     <!-- Pad 1 -->
     <div class="pad-card available">
       <div class="pad-card-accent"></div>
       <span class="pad-card-status badge-blue">Available</span>
       <div class="pad-number">PAD 1</div>
-      <div class="pad-name">Drive-Thru End-Cap</div>
-      <div class="pad-size">±3,750 SF · Drive-Thru CUP Approved</div>
-      <div class="pad-desc">Flexible drive-thru-ready pad beside In-N-Out. Options: drive-thru end cap, entire pad, ground lease, BTS, or RBTS. Drive-thru CUP approved.</div>
+      <div class="pad-name">Corner Shops</div>
+      <div class="pad-size">Divisible from ±1,000 SF · Patio</div>
+      <div class="pad-desc">Corner shops divisible from ±1,000 SF with patio. EV charging in lease negotiation.</div>
     </div>
 
     <!-- Pad 2 -->
@@ -530,9 +526,19 @@
       <div class="pad-card-accent"></div>
       <span class="pad-card-status badge-blue">Available</span>
       <div class="pad-number">PAD 2</div>
-      <div class="pad-name">Corner Shops</div>
-      <div class="pad-size">±5,000 SF · Demisable from ±1,000 SF</div>
-      <div class="pad-desc">Prime corner shops at Santa Anita Ave. Divisible from ±1,000 SF with patio. Ideal for single tenant or multi-tenant configuration.</div>
+      <div class="pad-name">Drive-Thru · CUP Approved</div>
+      <div class="pad-size">±1,500–4,000 SF · Stand-Alone or End-Cap</div>
+      <div class="pad-desc">Drive-thru CUP approved. Stand-alone or end-cap, ±1,500–4,000 SF.</div>
+    </div>
+
+    <!-- Pad 3 -->
+    <div class="pad-card available">
+      <div class="pad-card-accent"></div>
+      <span class="pad-card-status badge-blue">Available</span>
+      <div class="pad-number">PAD 3</div>
+      <div class="pad-name">Drive-Thru Ready</div>
+      <div class="pad-size">±1,500–2,500 SF</div>
+      <div class="pad-desc">Drive-thru-ready pad, ±1,500–2,500 SF.</div>
     </div>
 
   </div>
